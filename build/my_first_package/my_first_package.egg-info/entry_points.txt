@@ -1,3 +1,4 @@
 [console_scripts]
-
+my_node = my_first_package.my_node:main
+publisher_node = my_first_package.publisher_node:main
 
